@@ -1,0 +1,7 @@
+/* src/pages/listaVendedores.css */
+.lista-vendedores-page { padding: 16px; font-family: Arial, sans-serif; background:#f6f8fb; min-height:100vh; }
+.lista-vendedores-page header { display:flex; align-items:center; gap:12px; margin-bottom:12px; }
+.btn-voltar { padding:8px 12px; border-radius:6px; border:1px solid #ddd; background:#fff; cursor:pointer; }
+.search-box { display:flex; gap:8px; align-items:center; margin-bottom:12px; }
+.search-box input { padding:8px; border-radius:6px; border:1px solid #ccc; width:300px; }
+.btn-lupa { padding:8px 10px; border-radius:6px; border: none; background:#5bc0de; color:#fff; cursor:pointer; }

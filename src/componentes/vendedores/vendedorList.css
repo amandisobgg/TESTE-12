@@ -1,0 +1,20 @@
+/* src/vendedores/vendedorList.css */
+.tabela-vendedores {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+}
+
+.tabela-vendedores th, .tabela-vendedores td {
+  padding: 10px;
+  border: 1px solid #e0e0e0;
+}
+
+.tabela-vendedores th { background:#f7f7f7; text-align:left; }
+
+.acoes { display:flex; gap:8px; }
+
+.btn { padding:6px 8px; border-radius:6px; border: none; cursor:pointer; }
+.btn.view { background:#5bc0de; color:#fff; }
+.btn.edit { background:#f0ad4e; color:#fff; }
+.btn.remove { background:#d9534f; color:#fff; }

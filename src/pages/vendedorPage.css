@@ -1,0 +1,35 @@
+/* src/pages/VendedorPage.css */
+
+.vendedor-page-container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  max-width: 1400px;
+  margin: 0 auto;
+  }
+  
+  .page-subtitle {
+  font-size: 1.8rem;
+  color: #007bff;
+  border-bottom: 3px solid #007bff;
+  padding-bottom: 10px;
+  margin-bottom: 25px;
+  }
+  
+  .page-content-grid {
+  display: grid;
+  grid-template-columns: 1fr; /* Stacked layout on small screens */
+  gap: 30px;
+  }
+  
+  @media (min-width: 1024px) {
+  .page-content-grid {
+  /* Layout lado a lado (1 coluna para o Form, 2 para a Lista) */
+  grid-template-columns: 1fr 2fr;
+  }
+  }
+  
+  .section-lista h2 {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+  color: #333;
+  }

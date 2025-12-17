@@ -1,0 +1,24 @@
+.navbar-vendas {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  padding: 10px;
+  background-color: #f8f9fa;
+  border-radius: 5px;
+}
+
+.navbar-vendas button {
+  padding: 10px 15px;
+  background: #0d6efd;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.navbar-vendas button:hover {
+  background: #0b5ed7;
+  opacity: 0.9;
+}

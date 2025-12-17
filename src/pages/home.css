@@ -1,0 +1,86 @@
+/* Container principal da Home */
+.home-container {
+  padding: 30px;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  align-items: center; /* centraliza horizontalmente */
+  justify-content: flex-start; /* você pode usar center se quiser verticalmente centralizado */
+}
+
+/* Cabeçalho da Home */
+.home-header {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-align: center;
+  width: 100%;
+  max-width: 800px;
+}
+
+.home-header h1 {
+  margin-bottom: 5px;
+  font-size: 1.5rem;
+}
+
+.home-header h2 {
+  font-size: 1rem;
+  font-weight: normal;
+}
+
+/* Container dos grupos de menus */
+.menu-container {
+  display: flex;
+  gap: 50px;
+  justify-content: center; /* centraliza horizontalmente */
+  align-items: flex-start;
+  flex-wrap: wrap; /* quebra linhas se necessário */
+}
+
+/* Cada grupo de botões */
+.menu-group {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  border: 1px solid #ccc;
+  padding: 20px;
+  border-radius: 5px;
+  min-width: 200px;
+  text-align: center;
+}
+
+/* Botões padrão */
+.menu-button, .menu-button:disabled {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+  color: #333;
+  background-color: #f0f0f0;
+  transition: background-color 0.2s;
+}
+
+/* Hover dos botões padrão */
+.menu-button:hover:not(:disabled) {
+  background-color: #e0e0e0;
+}
+
+/* Botão principal (destacado) */
+.primary-button {
+  background-color: #28a745;
+  color: white;
+}
+
+.primary-button:hover {
+  background-color: #218838;
+}
+
+/* Se quiser adicionar ícones do Font Awesome dentro dos botões */
+.menu-button i {
+  margin-right: 8px;
+}

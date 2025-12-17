@@ -1,0 +1,23 @@
+.venda-list {
+  margin-top: 20px;
+}
+
+.venda-card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 0 8px #ccc;
+  margin-bottom: 15px;
+}
+
+.venda-card strong {
+  font-size: 16px;
+}
+
+.venda-card button {
+  margin-top: 10px;
+  background: red;
+  color: white;
+  border-radius: 6px;
+  padding: 6px 12px;
+}

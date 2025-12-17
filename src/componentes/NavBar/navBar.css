@@ -1,0 +1,35 @@
+.navbar-button {
+  position: fixed;
+  top: 20px;
+  right: 20px;   /* ⬅⬅⬅ AQUI FICA NA DIREITA */
+  font-size: 28px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  z-index: 999;
+}
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  right: -260px;
+  width: 250px;
+  height: 100%;
+  background: #222;
+  color: white;
+  padding: 20px;
+  transition: right 0.3s;
+  z-index: 998;
+}
+
+.sidebar.open {
+  right: 0;
+}
+
+.close-btn {
+  background: transparent;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+  color: white;
+}

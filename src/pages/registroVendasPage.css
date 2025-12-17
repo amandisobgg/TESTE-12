@@ -1,0 +1,66 @@
+/* ===============================
+   WRAPPER GERAL
+================================ */
+.adicionar-produto-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+/* ===============================
+   CAMPO DE BUSCA (CENTRALIZADO)
+================================ */
+.campo-busca-produto {
+  width: 100%;
+  max-width: 500px;
+}
+
+.campo-busca-produto input {
+  width: 100%;
+  height: 46px;
+  padding: 0 14px;
+  font-size: 15px;
+  border: 2px solid #28a745;
+  border-radius: 6px;
+}
+
+/* ===============================
+   LINHA DE BAIXO
+================================ */
+.linha-inferior-produto {
+  width: 100%;
+  max-width: 500px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* VALOR UNITÁRIO (ESQUERDA) */
+.valor-unitario {
+  width: 160px;
+  height: 44px;
+  padding: 0 12px;
+  border: 2px solid #28a745;
+  border-radius: 6px;
+  font-size: 14px;
+  text-align: center;
+}
+
+/* BOTÃO + (DIREITA) */
+.btn-adicionar-produto {
+  width: 60px;
+  height: 44px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 24px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-adicionar-produto:hover {
+  background-color: #218838;
+}

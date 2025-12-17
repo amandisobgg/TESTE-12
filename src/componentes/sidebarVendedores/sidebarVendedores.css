@@ -1,0 +1,22 @@
+/* src/componentes/sidebarVendedores/sidebarVendedores.css */
+.menu-vendedores { position: relative; display:inline-block; margin:10px; }
+.menu-btn {
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background:white;
+  cursor:pointer;
+}
+.menu-list {
+  position: absolute;
+  top: 44px;
+  left: 0;
+  background:white;
+  border: 1px solid #ddd;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  padding: 8px;
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+}
+.menu-list button { border:none; background:none; padding:6px; cursor:pointer; text-align:left; }

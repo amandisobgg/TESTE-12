@@ -1,0 +1,109 @@
+/* ================================
+   ESTILOS GERAIS DA LISTA
+================================ */
+.produto-list-container {
+  width: 95%;
+  max-width: 900px;
+  margin: 20px auto;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.12);
+}
+
+/* Título da sessão */
+.produto-list-container h3 {
+  margin-bottom: 20px;
+  font-size: 22px;
+  font-weight: bold;
+  color: #333;
+  text-align: left;
+}
+
+/* ================================
+   TABELA
+================================ */
+.produto-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.produto-table thead {
+  background: #f3f3f3;
+}
+
+.produto-table th {
+  padding: 12px;
+  font-size: 14px;
+  text-transform: uppercase;
+  color: #555;
+  text-align: left;
+  border-bottom: 2px solid #ddd;
+}
+
+.produto-table td {
+  padding: 12px;
+  border-bottom: 1px solid #e5e5e5;
+  font-size: 15px;
+  color: #333;
+}
+
+/* Alternância de cor nas linhas */
+.produto-table tr:nth-child(even) {
+  background: #fafafa;
+}
+
+/* Hover na linha */
+.produto-table tr:hover {
+  background: #eef6ff;
+}
+
+/* ================================
+   AÇÕES (olho, lápis, X)
+================================ */
+.produto-acoes {
+  display: flex;
+  gap: 10px;
+}
+
+/* Estilo padrão dos botões de ação */
+.btn-acao {
+  background: #fff;
+  border: 1px solid #ccc;
+  padding: 6px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 18px;
+  transition: 0.2s;
+}
+
+/* Ícone do olho */
+.btn-ver:hover {
+  background: #d9f0ff;
+  border-color: #7bc5f8;
+}
+
+/* Ícone do lápis */
+.btn-editar:hover {
+  background: #fff3cd;
+  border-color: #e0b645;
+}
+
+/* Ícone do X */
+.btn-excluir {
+  color: #c0392b;
+}
+.btn-excluir:hover {
+  background: #f8d7da;
+  border-color: #d9534f;
+}
+
+/* ================================
+   MENSAGEM “nenhum produto”
+================================ */
+.lista-vazia {
+  padding: 20px;
+  text-align: center;
+  color: #777;
+  font-size: 16px;
+}

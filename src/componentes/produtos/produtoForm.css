@@ -1,0 +1,34 @@
+.produto-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  max-width: 400px;
+}
+
+.produto-form h3 {
+  margin-top: 0;
+}
+
+.produto-form input,
+.produto-form textarea {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-family: inherit;
+}
+
+.produto-form button {
+  padding: 8px 16px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.produto-form button:hover {
+  background-color: #0056b3;
+}

@@ -1,0 +1,22 @@
+.produto-page {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.produto-page h2 {
+  margin-top: 0;
+  margin-bottom: 30px;
+}
+
+.produto-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+@media (max-width: 768px) {
+  .produto-content {
+    grid-template-columns: 1fr;
+  }
+}
